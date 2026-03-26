@@ -158,11 +158,5 @@ Thank you for reviewing my submission!
 
 ---
 
-# 🚀 FINAL STEP
-
-Before submitting:
-
-### 👉 Replace:
-```md
 git clone https://github.com/shafiqahmed-786/task-manager-flutter
 👉 https://drive.google.com/file/d/1-EO_jepeM-esIzkO_xUGGrkUhGLRn9J8/view?usp=drive_link
